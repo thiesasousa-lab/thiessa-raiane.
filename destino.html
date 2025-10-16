@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinos Inclusivos</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #52b788, #2d6a4f);
+    color: #fff;
+  }
+
+  header {
+    padding: 30px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  .card {
+    background: #fff;
+    color: #2d6a4f;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  }
+
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .card-content {
+    padding: 20px;
+  }
+
+  .card-content h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+  }
+
+  .card-content p {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .card-content .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #2d6a4f;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+  }
+
+  .card-content .btn:hover {
+    background: #1b4332;
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Explore Destinos Inclusivos</h1>
+  <p>Viagens pensadas para todos!</p>
+</header>
+
+<div class="container">
+  <div class="card">
+    <img src="praia pcd.jpg" alt="Praia acessível">
+    <div class="card-content">
+      <h3>Praia Inclusiva - RJ</h3>
+      <p>Esteiras, cadeiras anfíbias e banheiros adaptados para todos.</p>
+      <button type="button" onclick="window.location.href='detalhes.passagem.html';">Explorar Destinos</button>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="7042539_x240.jpg" alt="Montanha">
+    <div class="card-content">
+      <h3>Parque Nacional - MG</h3>
+      <p>Trilhas adaptadas, intérprete de Libras e guias treinados.</p>
+     <button type="button" onclick="window.location.href='parque.html';">Explorar Destinos</button>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images.jpg" alt="Cidade">
+    <div class="card-content">
+      <h3>City Tour - SP</h3>
+      <p>Transporte com elevador e guia acessível para todos.</p>
+      <button type="button" onclick="window.location.href='city.tour.html';">Explorar Destinos</button>
+
+    </div>
+  </div>
+</div>
+
+</body>
+<a class="btn-home" href="index.2.html">Voltar à Página Inicial</a>
+<a href="botao.continuar.html"></a> 
+<button type="button" onclick="window.location.href='finalizacao.html';">Seguir</button>
+ <a href=""></a>  
+
+
+</html>
+

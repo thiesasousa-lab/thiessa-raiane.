@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Cultural</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #a8dadc, #f1faee);
+            color: #333;
+        }
+
+        header {
+            position: relative;
+            background-color: #2e8b57;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        .home-button {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #2e8b57;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .home-button:hover {
+            background-color: #256b45;
+            transform: translateY(-2px);
+        }
+
+        main {
+            max-width: 600px;
+            margin: 50px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+
+        h2 {
+            color: #2e8b57;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin: 10px 0;
+        }
+
+        .continue-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 30px;
+            background-color: #2e8b57;
+            color: white;
+            font-weight: 600;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s, transform 0.2s;
+            text-decoration: none;
+        }
+
+        .continue-button:hover {
+            background-color: #256b45;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 650px) {
+            main {
+                margin: 30px 20px;
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Turismo Cultural</h1>
+        <button onclick="window.location.href='index.2.html'" class="home-button">← Home</button>
+    </header>
+
+    <main>
+        <h2>Detalhes do Pacote</h2>
+        <p>Visitas guiadas a museus, centros históricos e experiências culturais autênticas.</p>
+        <p>Duração: 4 dias / 3 noites</p>
+        <p>Preço: R$ 1.800 por pessoa</p>
+        <a href="detalhes.passagem.html" class="continue-button">Continuar</a>
+    </main>
+</body>
+</html>

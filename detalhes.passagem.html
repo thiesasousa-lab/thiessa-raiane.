@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Praia Inclusiva</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #2e8b57;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 10px 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin-right: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.1em;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    .section {
+      padding: 40px 20px;
+      margin: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #2e8b57;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .pricing {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+
+    .price-card {
+      background-color: #d6f5e3;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      width: 30%;
+      min-width: 250px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .price-card h3 {
+      font-size: 1.5em;
+      color: #2e8b57;
+    }
+
+    .price-card p {
+      font-size: 1.1em;
+      color: #333;
+    }
+
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 30px;
+      font-size: 1em;
+      color: white;
+      background-color: #2e8b57;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #256b45;
+    }
+
+    footer {
+      background-color: #2e8b57;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 30px;
+    }
+
+    footer p {
+      font-size: 1em;
+      margin-top: 10px;
+    }
+
+    .contact p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Praia Inclusiva</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#precos">Ingressos</a></li>
+        <li><a href="#atracoes">Atrações</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="sobre" class="section">
+    <h2>Sobre a Praia Inclusiva</h2>
+    <p>A Praia Inclusiva oferece acesso total à praia para todas as pessoas, com ou sem deficiência. Garantimos conforto, segurança e autonomia para que todos possam aproveitar o mar, a areia e as atrações litorâneas.</p>
+  </section>
+
+  <section id="precos" class="section">
+    <h2>Ingressos e Preços</h2>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Acesso Completo</h3>
+        <p>R$ 50,00</p>
+        <p>Acesso à praia e serviços inclusivos, como cadeiras de rodas adaptadas e rampas de acesso.</p>
+      </div>
+      <div class="price-card">
+        <h3>Meio Período</h3>
+        <p>R$ 30,00</p>
+        <p>4 horas de aproveitamento na praia com suporte inclusivo.</p>
+      </div>
+      <div class="price-card">
+        <h3>Pacote Família</h3>
+        <p>R$ 120,00</p>
+        <p>Acesso para até 4 pessoas com acompanhamento inclusivo e atividades recreativas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="atracoes" class="section">
+    <h2>Atrações</h2>
+    <ul>
+      <li>Praia acessível com rampas e piso tátil</li>
+      <li>Banheiros adaptados</li>
+      <li>Quiosques inclusivos</li>
+      <li>Atividades recreativas para todos</li>
+      <li>Espaços de descanso e sombra acessíveis</li>
+    </ul>
+  </section>
+
+  <button type="button" onclick="window.location.href='botao.continuar.html';">Finalizar</button>
+  
+  <footer>
+    <div class="contact" id="contato">
+      <h3>Entre em contato</h3>
+      <p>Email: thiessaraiane@gmail.com</p>
+      <p>Telefone: (62) 99361-4971</p>
+    </div>
+    <p>&copy; 2025 Praia Inclusiva - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>

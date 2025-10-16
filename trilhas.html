@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trilhas e Natureza</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #2e8b57;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 10px 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin-right: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.1em;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    .section {
+      padding: 40px 20px;
+      margin: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #2e8b57;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .pricing {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+
+    .price-card {
+      background-color: #d6f5e3;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      width: 30%;
+      min-width: 250px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .price-card h3 {
+      font-size: 1.5em;
+      color: #2e8b57;
+    }
+
+    .price-card p {
+      font-size: 1.1em;
+      color: #333;
+    }
+
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 30px;
+      font-size: 1em;
+      color: white;
+      background-color: #2e8b57;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #256b45;
+    }
+
+    footer {
+      background-color: #2e8b57;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 30px;
+    }
+
+    footer p {
+      font-size: 1em;
+      margin-top: 10px;
+    }
+
+    .contact p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Trilhas e Natureza</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#precos">Pacotes</a></li>
+        <li><a href="#atracoes">Atrações</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="sobre" class="section">
+    <h2>Sobre Trilhas e Natureza</h2>
+    <p>Descubra trilhas incríveis, cachoeiras secretas e paisagens naturais deslumbrantes. Nossos pacotes oferecem caminhadas guiadas, observação de fauna e flora, atividades de aventura e contato total com a natureza de forma segura e sustentável.</p>
+  </section>
+
+  <section id="precos" class="section">
+    <h2>Pacotes e Preços</h2>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Pacote Aventura Completa</h3>
+        <p>R$ 2.500</p>
+        <p>5 dias / 4 noites, incluindo trilhas guiadas, cachoeiras, camping e atividades de aventura.</p>
+      </div>
+      <div class="price-card">
+        <h3>Pacote Natureza Express</h3>
+        <p>R$ 1.400</p>
+        <p>3 dias / 2 noites, com trilhas curtas, visita a cachoeiras e observação de fauna.</p>
+      </div>
+      <div class="price-card">
+        <h3>Pacote Família</h3>
+        <p>R$ 3.200</p>
+        <p>5 dias / 4 noites para até 4 pessoas, trilhas seguras e atividades de educação ambiental.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="atracoes" class="section">
+    <h2>Atrações e Experiências</h2>
+    <ul>
+      <li>Trilhas guiadas em diferentes níveis de dificuldade</li>
+      <li>Cachoeiras e rios para banho seguro</li>
+      <li>Observação de aves e animais silvestres</li>
+      <li>Camping e noites sob as estrelas</li>
+      <li>Oficinas de educação ambiental</li>
+      <li>Fotografia da natureza e paisagens</li>
+    </ul>
+  </section>
+
+  <button type="button" onclick="window.location.href='botao.continuar.html';">Reservar Agora</button>
+  
+  <footer>
+    <div class="contact" id="contato">
+      <h3>Entre em contato</h3>
+      <p>Email: thiessaraiane@gmail.com</p>
+      <p>Telefone: (62) 99361-4971</p>
+    </div>
+    <p>&copy; 2025 Trilhas e Natureza - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>

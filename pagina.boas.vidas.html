@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bem-vindo(a)!</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #d6f5e3, #a8e6cf); /* tons suaves combinando com verde */
+      color: #333;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      background-color: #ffffff; /* branco para contraste */
+      padding: 50px 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h1 {
+      color: #2e8b57; /* verde padronizado */
+      font-size: 2.8em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      color: #2e8b57; /* texto também em verde suave */
+    }
+
+    a.button {
+      display: inline-block;
+      padding: 14px 30px;
+      font-size: 1em;
+      font-weight: bold;
+      color: white;
+      background-color: #2e8b57; /* verde padronizado */
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    a.button:hover {
+      background-color: #256b45; /* verde escuro no hover */
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Seja bem-vindo(a)!</h1>
+    <p>
+      Olá! Que bom ter você por aqui. Explore nossa plataforma com conforto e aproveite tudo o que preparamos para você.
+    </p>
+    <a href="login.html" class="button">Continuar</a>
+  </div>
+</body>
+</html>

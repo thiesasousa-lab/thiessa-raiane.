@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finalização da Reserva | Turismo Inclusivo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #e9f9ef;
+      color: #034d1f;
+    }
+
+    header {
+      background-color: #2e8b57;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+    main {
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1, h2 {
+      color: #2e8b57;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 5px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #2e8b57;
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 20px;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #276947;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #555;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        margin: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Turismo para Todos 🌍</h1>
+  <p>Finalização da sua reserva inclusiva</p>
+</header>
+
+<main>
+  <h2>Confirme seus dados</h2>
+  <form action="/confirmacao" method="post">
+    <label for="nome">Nome completo:</label>
+    <input type="text" id="nome" name="nome" required>
+
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="telefone">Telefone:</label>
+    <input type="tel" id="telefone" name="telefone" required>
+
+    <label for="destino">Destino escolhido:</label>
+    <select id="destino" name="destino" required>
+      <option value="">Selecione</option>
+      <option value="praia">Pacote Praia Acessível</option>
+      <option value="montanha">Trilha com acessibilidade</option>
+      <option value="cidade">Turismo Cultural com Libras</option>
+    </select>
+
+    <label for="necessidades">Necessidades específicas:</label>
+    <textarea id="necessidades" name="necessidades" rows="4" placeholder="Informe se precisa de intérprete de Libras, cadeira adaptada, acompanhante, etc."></textarea>
+
+    <button type="submit">Finalizar Reserva</button>
+  </form>
+</main>
+
+<footer>
+  &copy; 2025 Turismo para Todos | Acessibilidade é um direito
+</footer>
+
+</body>
+
+</html><button type="button" onclick="window.location.href='final.html';">Seguir</button>

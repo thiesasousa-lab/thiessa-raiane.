@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parque Inclusivo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0fff4;
+      color: #333333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #2E8B57;
+      color: white;
+      padding: 25px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 10px 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin-right: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.1em;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    .section {
+      padding: 40px 20px;
+      margin: 20px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #2E8B57;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .pricing {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .price-card {
+      background-color: #b7e7c1;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      width: 30%;
+      min-width: 250px;
+      margin: 10px;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .price-card h3 {
+      font-size: 1.6em;
+      color: #2E8B57;
+    }
+
+    .price-card p {
+      font-size: 1.1em;
+      color: #333;
+    }
+
+    button {
+      display: block;
+      margin: 30px auto;
+      padding: 12px 30px;
+      font-size: 1.2em;
+      background-color: #2E8B57;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #256c46;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #2E8B57;
+      color: white;
+      text-align: center;
+      padding: 25px 0;
+    }
+
+    footer p {
+      font-size: 1em;
+      margin-top: 10px;
+    }
+
+    .contact p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>Parque Inclusivo</h1>
+      <p>Turismo acessível, natureza e igualdade para todos</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#ingressos">Ingressos</a></li>
+        <li><a href="#atracoes">Atrações</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="sobre" class="section">
+    <h2>Sobre o Parque Inclusivo</h2>
+    <p>O <strong>Parque Inclusivo</strong> é um projeto de turismo acessível voltado para pessoas com deficiência (PCDs). Criado por uma agência especializada em inclusão, o parque foi planejado para garantir conforto, segurança e lazer a todos, independentemente de suas limitações.</p>
+    <p>Com rampas acessíveis, pisos táteis, sinalização em braile, intérpretes de Libras e áreas adaptadas, o espaço busca celebrar a diversidade e o direito de todos de viver experiências inesquecíveis em meio à natureza.</p>
+  </section>
+
+  <section id="ingressos" class="section">
+    <h2>Ingressos e Pacotes</h2>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Entrada Inclusiva</h3>
+        <p>R$ 30,00</p>
+        <p>Acesso total ao parque, incluindo trilhas adaptadas e áreas sensoriais.</p>
+      </div>
+      <div class="price-card">
+        <h3>Pacote Experiência</h3>
+        <p>R$ 70,00</p>
+        <p>Inclui entrada, visita guiada com intérprete de Libras e transporte adaptado.</p>
+      </div>
+      <div class="price-card">
+        <h3>Turismo Acessível Premium</h3>
+        <p>R$ 120,00</p>
+        <p>Tour completo com acompanhamento especializado, atividades inclusivas e almoço acessível.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="atracoes" class="section">
+    <h2>Atrações Inclusivas</h2>
+    <p>O Parque Inclusivo foi pensado para que todos possam participar de forma plena. Confira algumas das nossas principais atrações:</p>
+    <ul>
+      <li>Trilhas ecológicas adaptadas para cadeirantes</li>
+      <li>Área sensorial para estímulo tátil, sonoro e olfativo</li>
+      <li>Mirante acessível com piso antiderrapante e sinalização em braile</li>
+      <li>Guias treinados para atendimento inclusivo</li>
+      <li>Atividades de relaxamento e alongamento em grupo</li>
+      <li>Espaço gastronômico acessível e inclusivo</li>
+    </ul>
+  </section>
+
+  <button type="button" onclick="window.location.href='botao.continuar.html';">Finalizar Reserva</button>
+
+  <footer>
+    <div class="contact" id="contato">
+      <h3>Entre em contato</h3>
+      <p>Email: thiessaraiane@gmail.com</p>
+      <p>Telefone: (62) 99361-4971</p>
+    </div>
+    <p>&copy; 2025 Parque Inclusivo - Agência de Turismo Acessível | Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
